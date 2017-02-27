@@ -1,6 +1,6 @@
 
 - [[dashboard]]
-- [[detailPage..]]
+- [[detailPages..]]
 - [[help]]
 - [[info]]
 - [[loginPage]]
