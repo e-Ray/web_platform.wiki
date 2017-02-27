@@ -25,7 +25,7 @@ Sets state corresponding to input
 ## handleSubmit
 ### Description
 Calls login function of [[auth]].
-If errors occur [handleError](##handleError) will be called with the errorcode as parameter.
+If errors occur handleError will be called with the errorcode as parameter.
 ## handleError
 ### Description
 Sets the state corresponding to the errorcode.
