@@ -4,6 +4,7 @@ Implements Appbar with Menu which is used by React-Router and is shown on all pa
 
 # Needed Arguments:
  - none
+
 # Dependencies:
  - material-ui/
     - AppBar
