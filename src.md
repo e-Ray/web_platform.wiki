@@ -1,6 +1,6 @@
 Src - Folder
 
-- [__snapshots__](https://github.com/e-Ray/web_platform/wiki/src/snapshots)
+- (snapshots)
 - [api](https://github.com/e-Ray/web_platform/wiki/src/api)
 - [environment](https://github.com/e-Ray/web_platform/wiki/src/enivronment)
 - [stories](https://github.com/e-Ray/web_platform/wiki/src/stories)
