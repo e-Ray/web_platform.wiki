@@ -1,7 +1,12 @@
 
+- [[adminDashboard]]
 - [[bar]]
 - [[createAccount]]
 - [[datePicker]]
 - [[detailPage]]
 - [[dropoutButton]]
+- [[dropoutButtonSensor]]
+- [[erayCard]]
+- [[erayCardChart]]
 - [[loginText]]
+- [[userCard]]
