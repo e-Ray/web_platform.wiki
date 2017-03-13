@@ -12,6 +12,9 @@ dialog, the eray is then owned by the user.
 - clearArrays() (function provided in [[adminDashboard]])
 
 ## Functions
+### elementOf(arr, obj)
+#### Description
+Checks if the given Object is in the given Array.
 ### setErayToOwned(eray)
 #### Description
 Clears all eray arrays since they get filled automatically by map function in the constructor
