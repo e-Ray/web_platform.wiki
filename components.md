@@ -1,2 +1,3 @@
 
 - [[generic]]
+- [[sensors]]
