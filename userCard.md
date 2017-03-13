@@ -1,10 +1,11 @@
 # userCard
 ## Description
 A [Card](http://www.material-ui.com/#/components/card) that shows the owned erays 
-of given User. 
+of given User. With a click on an eray-listitem [[erayCardChart]] is called for this eray.
+
 Contains a [Dialog](http://www.material-ui.com/#/components/dialog) that contains a 
-list of erays that are not owned by the given User. With a click on an eray-listitem
-the eray is then owned by the user.
+list of erays that are not owned by the given User. With a click on an eray-listitem, within the
+dialog, the eray is then owned by the user.
 
 ## Arguments
 - user (object created in [[adminDashboard]])
