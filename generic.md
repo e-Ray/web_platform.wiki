@@ -1,8 +1,9 @@
 
 - [[adminDashboard]]
 - [[bar]]
+- [[chart]]
 - [[createAccount]]
-- [[datePicker]]
+- [[customDatePicker]]
 - [[detailPage]]
 - [[dropoutButton]]
 - [[dropoutButtonSensor]]
