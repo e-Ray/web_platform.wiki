@@ -5,7 +5,7 @@
 - [[createAccount]]
 - [[customDatePicker]]
 - [[detailPage]]
-- [[dropoutButton]]
+- [[dropoutButtonRange]]
 - [[dropoutButtonSensor]]
 - [[erayCard]]
 - [[erayCardChart]]
