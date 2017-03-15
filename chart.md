@@ -1,4 +1,4 @@
-# sensor
+# chart
 ## Description
 Fetches Data for given sensor and range.
 Returns LineChart with asked data.
